@@ -17,6 +17,7 @@ public class VulnerableApp {
         Scanner scanner = new Scanner(System.in);
         System.out.print("Enter your name: ");
         return scanner.nextLine();
+        
     }
 
     public static void sendEmail(String to, String subject, String body) {
