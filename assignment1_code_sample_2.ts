@@ -10,12 +10,13 @@ const dbConfig = {
     database: 'mydb'
 };
 
+
 function getUserInput(): Promise<string> {
     const rl = readline.createInterface({
         input: process.stdin,
         output: process.stdout
     });
-    
+
 
     return new Promise((resolve) => {
         rl.question('Enter your name: ', (answer) => {
