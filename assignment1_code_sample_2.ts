@@ -11,6 +11,7 @@ const dbConfig = {
 };
 
 
+
 function getUserInput(): Promise<string> {
     const rl = readline.createInterface({
         input: process.stdin,
